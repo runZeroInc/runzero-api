@@ -1,6 +1,6 @@
 {
   "dependencies": {
-    "@openapitools/openapi-generator-cli": "^2.34.0",
+    "@openapitools/openapi-generator-cli": "^2.44.1",
     "js-yaml": "^4.1.0",
     "puppeteer": "^25.1.0",
     "swagger-ui-dist": "=4.11.0"
